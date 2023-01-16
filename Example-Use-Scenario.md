@@ -3,8 +3,7 @@ User = Typical PERSON using System
 
 1. User creates an account on System website; logs in
 2. User selects 'Add Node'
-3. User downloads ISO
-(User burns ISO using another program)
+3. User downloads ISO (User burns ISO using another program)
 4. User boots off ISO on a separate computer
   1. System discovers system (specs, DISKS)
   2. System installs itself (single disk, raid?)
