@@ -4,11 +4,13 @@ User = Typical PERSON using System
 1. User creates an account on System website; logs in
 2. User selects 'Add Node'
 3. User downloads ISO (User burns ISO using another program)
-4. User boots off ISO on a separate computer
+4. User boots off ISO on a separate computer 
+    
+    a. System discovers system (specs, DISKS)
 
-  i. System discovers system (specs, DISKS)
-  ii. System installs itself (single disk, raid?)
-  iii. System registers/configures itself (Kubernetes, VPN, etc.)
+    b. System installs itself (single disk, raid?)
+
+    c. System registers/configures itself (Kubernetes, VPN, etc.)
 
 5. User sees Node entry on System website
 6. User selects 'WordPress' software to install
