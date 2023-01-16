@@ -5,9 +5,11 @@ User = Typical PERSON using System
 2. User selects 'Add Node'
 3. User downloads ISO (User burns ISO using another program)
 4. User boots off ISO on a separate computer
+
   i. System discovers system (specs, DISKS)
   ii. System installs itself (single disk, raid?)
   iii. System registers/configures itself (Kubernetes, VPN, etc.)
+
 5. User sees Node entry on System website
 6. User selects 'WordPress' software to install
 7. System launches preconfigured Kubernetes deployment (Kustomize?)
