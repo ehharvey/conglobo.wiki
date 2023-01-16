@@ -19,6 +19,23 @@ Our app will have a front-end that is web-accessible.
 ## Summary
 Users' Nodes will run a Linux-based OS.
 
+## Considerations
+* Immutability: Some Linux distros are designed to be [immutable](https://github.com/castrojo/awesome-immutable)
+* Performance
+* Software selection: Not very critical, however, some distros will support our software choice better than others. For example, Ubuntu will work well with MicroK8s
+
+## Options
+* Ubuntu
+* AlmaLinux (RHEL clone)
+* Container-based OS
+
 # Node Networking Provider
-## SUmmary
-Users' Nodes will need to connect, both to our service, and to other Nodes belonging to the same user.
+## Summary
+Users' Nodes will need to connect, both to our service, and to other Nodes belonging to the same user. All options build off [WireGuard](https://www.wireguard.com/).
+
+## Options
+* TailScale
+    * Automated WireGuard management to created **mesh networks** between devices that have WireGuard installed.
+    * [NPM Package](https://www.npmjs.com/package/@tailscale/connect) that launches a TailScale client in a web browser
+* NetMaker
+    * Similar to TailScale. However, it is completely self-managed. Offers more advanced software-defined networking.
