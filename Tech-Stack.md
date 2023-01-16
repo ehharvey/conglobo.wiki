@@ -11,9 +11,9 @@ Our app will have a front-end that is web-accessible.
 * :-1: Seems difficult to use Wasm. Web performance seems lacking: https://www.reddit.com/r/FlutterDev/comments/vx3r0b/when_will_flutter_web_be_ready/
 
 ### React
-:+1: Wasm
-:+1: Good performance on web
-:-1: Not Google
+* :+1: Wasm
+* :+1: Good performance on web
+* :-1: Not Google
 
 # Node OS
 ## Summary
