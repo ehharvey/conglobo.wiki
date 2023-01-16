@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/36806437/212771470-4fe281e7-f4df-4563-b38d-c9c065b9a1a2.png)
+
 # Frontend
 ## Summary
 Our app will have a front-end that is web-accessible.
