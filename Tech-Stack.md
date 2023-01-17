@@ -1,5 +1,14 @@
 
+# Rough Architecture
+## Diagram
 ![image](https://user-images.githubusercontent.com/36806437/212771470-4fe281e7-f4df-4563-b38d-c9c065b9a1a2.png)
+
+## Discussion
+We are exploring an architecture that centres around the users' web browsers. This architecture would simplify operation and security.
+
+Users will use an ISO (retrieved from the web app) to install a customized Linux distribution to their computer. They would then access their computer (e.g., Node) from the web app.
+
+This means that the web app must be able to connect to users' machines. We are currently thinking of using a VPN service. WireGuard is a modern VPN protocol that we can use. There are several services that build upon WireGuard (essentially automating its deployment). See the Networking section for more details. Put together, we are thinking of using a WireGuard-based solution, meaning that our web app must be able to communicate via this protocol.
 
 # Frontend
 ## Summary
