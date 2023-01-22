@@ -51,3 +51,6 @@ Users' Nodes will need to connect, both to our service, and to other Nodes belon
     * [NPM Package](https://www.npmjs.com/package/@tailscale/connect) that launches a TailScale client in a web browser
 * NetMaker
     * Similar to TailScale. However, it is completely self-managed. Offers more advanced software-defined networking.
+
+# Also see
+* https://kairos.io/docs/
