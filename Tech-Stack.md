@@ -54,3 +54,4 @@ Users' Nodes will need to connect, both to our service, and to other Nodes belon
 
 # Also see
 * https://kairos.io/docs/
+* https://github.com/cedrickchee/awesome-wireguard
