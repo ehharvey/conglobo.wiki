@@ -1,5 +1,9 @@
 * Tailscale
   * A mesh network VPN service.
+    * Mesh VPNs typically work using WireGuard, a VPN protocol
+    * They use a coordination server that facilitates direct connections between devices
+    * Most modern VPN services create a virtualized ethernet adapter which is the VPN
+    * Connections traditional protections like incoming firewalls and NAT
   * To use:
     * Install the client on any device that you want to join the network
     * That device will receive a static IP address on a new (virtualized) network interface
