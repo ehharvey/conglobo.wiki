@@ -30,3 +30,38 @@
 #### Steps
 1. Select view service
 2. View current service information (summary style)
+
+
+```
+@startuml
+
+title Package - Use Case Diagram
+
+
+rectangle System {
+    rectangle "Node Management" {
+      (Add Node)
+      (Remove Node)
+      (View Node Summary)
+      (View Node Details)
+    }
+    
+    rectangle "Service Management" {
+      (Add Service)
+      (View Current Services)
+      (Remove Service)
+      (View Service Details)
+    }
+    
+    rectangle "Setup Managment" {
+      (Download VPN)
+      (Install Desktop App)
+    }
+}
+
+:User: 
+
+
+
+@enduml
+```
