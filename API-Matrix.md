@@ -1,6 +1,6 @@
 | HTTP Method | Endpoint | Request Parameters | Request Body | Description | Response Status Code | Response Body |
 | --- | --- | --- | --- | --- | --- | --- |
-| GET | /health-check | N/A | N/A | Returns the health status of the node. | 200 | {"health": "Good", "status": true} |
+| GET | /health-check | N/A | N/A | Returns the health status of the node. | 200 | {"IP":"127.0.0.1","health": "Good", "status": true} |
 | POST | /node/activate | N/A | N/A | Activates the node. | 200 | {"health": "Good", "status": true} |
 | POST | /node/deactivate | N/A | N/A | Deactivates the node. | 200 | {"health": "Good", "status": false} |
 | GET | /active-service | N/A | N/A | Returns a list of all active services and status. | 200 | {"service1": {"status": true}, "service2": {"status": false}} |
