@@ -4,3 +4,18 @@ A service is a software application loaded, disabled, or enabled. The system can
 | :--------------: |
 |   + title:String (Unique) |
 |   + description:String |
+
+
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+|   Service  |
+| :--------------: |
+|   + title: String (Unique) |
+|   + description: String |
+|   + status: enum | 
+|   + logs: String |
+|   + version: String |
+|   + type: enum |
+|   + endpoint/url: String |
