@@ -10,6 +10,8 @@ A service is a software application loaded, disabled, or enabled. The system can
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
+From a backend perspective, these are the attributes that are primarily needed: 
+
 |   Service  |
 | :--------------: |
 |   + title: String (Unique) |
