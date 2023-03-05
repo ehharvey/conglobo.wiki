@@ -66,3 +66,8 @@ This section describes the steps users will take when using the desktop app:
 Our initial design is focusing on using Tailscale for now for simplicity. 
 * Step 2 should exist for when we add VPN providers
 * Step 3 will simply ask for Tailscale authentication key
+
+# Read further
+* [disks_desktop pub.dev package](https://pub.dev/packages/disks_desktop)
+   * This package lets us discover USB drives
+   * This package may not let us interact/format these drives. We can rely on simply CLI tools instead.
