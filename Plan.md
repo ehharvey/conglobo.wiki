@@ -22,8 +22,8 @@
 
 ## Management App
 - Runs on Node Kubernetes Cluster
-- Adds "Services": other applications that run on Kubernetes cluster
-- Removes Services
+- Enable "Services": other applications that run on Kubernetes cluster
+- Disable Services
 - Configures proxy to Services
 - (Provides backups via download)
 - (Adds "Nodes": other nodes that will join the cluster)
