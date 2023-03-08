@@ -52,7 +52,7 @@ Services run on Nodes (via Kubernetes)
 - Accompanying form
 
 # Roadmap
-## Due March 18
+## Due March 15
 ### Desktop App
 - All required functionality
 
@@ -65,7 +65,7 @@ Services run on Nodes (via Kubernetes)
 ### Services
 - VS Code in a browser
 
-## Due March 25
+## Due March 29
 ### Services
 - Machine Learning App
 - Storage
