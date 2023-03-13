@@ -4,6 +4,9 @@ A service is a software application loaded, disabled, or enabled. The system can
 | :--------------: |
 |   + title:String (Unique) |
 |   + description:String |
+|   + enabled/disabled: bool
+|   + volumes: List of paths to be mounted |
+|   + httpPort: port used by HTTP of service (usually 80/443) |
 
 
 
