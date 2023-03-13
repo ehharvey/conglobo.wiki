@@ -5,10 +5,10 @@ A service is a software application loaded, disabled, or enabled. The system can
 |   + title:String (Unique) |
 |   + description:String |
 |   + enabled/disabled: bool
-|   + volumes: List of paths to be mounted |
+|   + mounts: List of paths to be mounted |
 |   + httpPort: port used by HTTP of service (usually 80/443) |
 
-
+The backend API will need to track volumes that will fulfill mounts. https://docs.docker.com/storage/volumes/
 
 
 
