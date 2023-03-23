@@ -41,7 +41,7 @@ The basic technical procedure to create UEFI-compatible USB boot drives is as fo
 4. Create the Autoinstall material
    1. Create a directory `nocloud` onto the root of the USB drive
    2. Insert `user-data` and `meta-data` into `nocloud` directory
-   3. Modify `boot/grub/grub.cfg`, replacing all text in this file with the one listed below.
+   3. Modify `boot/grub/grub.cfg` (located at root of the USB drive), replacing all text in this file with the one listed below.
         ```
         set timeout=30
 
