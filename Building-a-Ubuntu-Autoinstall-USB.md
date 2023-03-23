@@ -41,8 +41,14 @@ The basic technical procedure to create UEFI-compatible USB boot drives is as fo
 4. Create the Autoinstall material
    1. Create a directory `nocloud` onto the root of the USB drive
    2. Insert `user-data` and `meta-data` into `nocloud` directory
-   3. Modify `boot/grub/grub.cfg`, ensuring this menu entry is the default.
+   3. Modify `boot/grub/grub.cfg`, replacing all text in this file with the one listed below.
         ```
+        set timeout=30
+
+        loadfont unicode
+
+        set menu_color_normal=white/black
+        set menu_color_highlight=black/light-gray
         menuentry "Autoinstall Ubuntu Server" {
            set gfxpayload=keep
            linux	/casper/vmlinuz	autoinstall	ds=nocloud\;s=/cdrom/nocloud/	---
