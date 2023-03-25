@@ -1,41 +1,28 @@
-| HTTP Method | Endpoint | Request Parameters | Request Body | Description | Response Status Code | Response Body |
-| --- | --- | --- | --- | --- | --- | --- |
-| GET | /health-check | N/A | N/A | Returns the health status of the node. | 200 | {"IP":"127.0.0.1","health": "Good", "status": true} |
-| POST | /node/activate | N/A | N/A | Activates the node. | 200 | {"health": "Good", "status": true} |
-| POST | /node/deactivate | N/A | N/A | Deactivates the node. | 200 | {"health": "Good", "status": false} |
-| GET | /active-service | N/A | N/A | Returns a list of all active services and status. | 200 | {"service1": {"status": true}, "service2": {"status": false}} |
-| POST | /active-service/toggle | title, status | N/A | Changes the active status of a service. | 200 | {"status": true} |
-| POST | /active-service | N/A | {"title": "service_name"} | Adds a new service to the list of active services. | 201 | {"result": true} |
-| DELETE | /active-service | title | N/A | Removes an active service from the list. | 200 | {"result": true} |
-| GET | /services | N/A | N/A | Returns a list of all available services. | 200 | {"service1": {"title": "service1", "description": "description1"}, "service2": {"title": "service2", "description": "description2"}} |
-| POST | /services | N/A | {"title": "service_name", "description": ""} | Adds a new service to the list of available services. | 201 | {"service_name": {"title": "service_name", "description": ""}} |
-| DELETE | /services/[service_title] | N/A | N/A | Removes a service from the list of available services. | 200 | {"result": true} |
+Route | HTTP Method | Description
+-- | -- | --
+/ | GET | Serves the index.html file from the static_folder directory.
+/<path:path> | GET | Serves the specified file or directory from the static_folder directory.
+/health-check | GET | Returns the health status of the server.
+/node/activate | POST | Activates the node and updates its status.
+/node/deactivate | POST | Deactivates the node and updates its status.
+/active-apps | GET | Returns the list of active apps and their statuses.
+/active-apps/toggle?title=xxx&status=yyy | POST | Toggles the active status of the specified app and updates the active-apps.json file. Returns the updated status of the app.
 
-`active-services.json` is the list of loaded services on the server. The following is the format for json. 
-```{
-    "service1": {
-        "status": true
-    },
-    "service2": {
-        "status": false
-    },
-    "service3": {
-        "status": false
-    }
-}
-```
-
-`services.json` is the list of services on the system that can be loaded (or activated) on the servers. 
+`active-apps.json` is the list of loaded services on the server. The following is the format for json. 
 ```
 {
-    "service1": {
-        "status": true
-    },
-    "service2": {
-        "status": false
-    },
-    "service3": {
-        "status": false
+    "Visual Studio in Browser": {
+        "description": "Run a visual studio instance on your cluster network!",
+        "github": "https://github.com/example",
+        "status": true,
+        "logs": "Empty",
+        "version": "1.0",
+        "type": "enum",
+        "endpoint/url": "String",
+        "mounts": [
+            "List of paths to be mounted"
+        ],
+        "httpPort": "port used by HTTP of service (usually 80/443)"
     }
 }
 ```
